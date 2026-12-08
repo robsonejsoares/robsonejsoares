@@ -18,13 +18,13 @@
   ]]></style>
 
   <rect class="bg" x="1" y="1" width="488" height="208" rx="6" stroke="url(#edge)" stroke-width="1.2"/><rect x="1" y="1" width="488" height="208" rx="6" fill="url(#gridp)"/>
-  <text class="ttl" x="26" y="38" font-size="16" font-weight="700">⚡ Estatísticas de Robson Soares</text>
+  <text class="ttl" x="26" y="38" font-size="16" font-weight="700">⚡ O que eu desenvolvo</text>
   <g font-size="13">
-    <text class="lb" x="26" y="76">⭐ Repositórios públicos:</text><text class="v2" x="300" y="76" text-anchor="end" font-weight="700">1</text>
-    <text class="lb" x="26" y="104">🔒 Repositórios privados:</text><text class="v3" x="300" y="104" text-anchor="end" font-weight="700">3</text>
-    <text class="lb" x="26" y="132">📦 Repositórios no total:</text><text class="v4" x="300" y="132" text-anchor="end" font-weight="700">4</text>
-    <text class="lb" x="26" y="160">🚀 Projetos em destaque:</text><text class="v2" x="300" y="160" text-anchor="end" font-weight="700">3</text>
-    <text class="lb" x="26" y="188">📅 No GitHub desde:</text><text class="v1" x="300" y="188" text-anchor="end" font-weight="700">2023</text>
+    <text class="lb" x="26" y="76">🔌 APIs REST</text><text class="v2" x="205" y="76" font-weight="700">Java · Spring</text>
+    <text class="lb" x="26" y="104">🖥️ Interfaces web</text><text class="v3" x="205" y="104" font-weight="700">React · Next.js</text>
+    <text class="lb" x="26" y="132">🗄️ Bancos de dados</text><text class="v4" x="205" y="132" font-weight="700">SQL · NoSQL</text>
+    <text class="lb" x="26" y="160">🔐 Autenticação</text><text class="v2" x="205" y="160" font-weight="700">JWT · MFA</text>
+    <text class="lb" x="26" y="188">🐳 Ambientes</text><text class="v1" x="205" y="188" font-weight="700">Docker · Flyway</text>
   </g>
   <g transform="translate(400 106)">
     <circle class="rg" r="46" fill="none" stroke-width="3"/>
