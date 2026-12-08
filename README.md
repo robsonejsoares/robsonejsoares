@@ -20,7 +20,7 @@
 
 <div align="center">
 
-<img src="./assets/projects-panel.svg" alt="Crachá de Robson Soares e projetos em destaque: SmartClin, Portfólio e Ministério Plantar" width="100%"/>
+<img src="./assets/projects-panel.svg" alt="Crachá de Robson Soares e projetos em destaque: Portfólio, Ally e Ministério Plantar" width="100%"/>
 
 </div>
 
